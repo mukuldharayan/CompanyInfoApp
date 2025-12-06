@@ -1,0 +1,37 @@
+{
+  "appBar": {
+    "title": "My Company",
+    "backgroundColor": "#0B5FFF",
+    "titleColor": "#FFFFFF"
+  },
+  "defaultStyles": {
+    "cardBackground": "#FFFFFF",
+    "cardCornerRadius": 12,
+    "titleTextSizeSp": 18,
+    "bodyTextSizeSp": 14,
+    "tileBackground": "#F1F1F1",
+    "tileTextColor": "#111111"
+  },
+  "spacing": {
+    "cardMarginDp": 8,
+    "cardPaddingDp": 14,
+    "gridSpacingDp": 8
+  },
+  "components": [
+    {
+      "type": "card",
+      "title": "About Company",
+      "description": "We build great apps. Edit this JSON to change styles,spacing and sizes without touching code."
+    },
+    {
+      "type": "grid",
+      "title": "Products",
+      "tiles": ["Mobile","Web","API","Cloud","AI","UX"]
+    },
+    {
+      "type": "card",
+      "title": "Contact",
+      "description": "Email: hello@company.com\nPhone: +91-9098787656"
+    }
+  ]
+}
